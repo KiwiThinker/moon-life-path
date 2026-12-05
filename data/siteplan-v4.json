@@ -1,0 +1,147 @@
+{
+  "version": 4,
+  "title": "Illustrative south pole site plan",
+  "review_only": true,
+  "note": "Illustrative \u2014 not a real base or announced site. Positions are examples.",
+  "credit": "Base: NASA/GSFC LOLA, Barker et al. 2021",
+  "projection": {
+    "type": "south_polar_stereographic",
+    "lat_0": -90.0,
+    "lon_0": 0.0,
+    "R_m": 1737400.0,
+    "k": 1.0,
+    "units": "meters",
+    "xy_convention": "x = rho * sin(lon), y = rho * cos(lon); 0\u00b0E up, 90\u00b0E right"
+  },
+  "origin": {
+    "name": "illustrative_base",
+    "description": "2 km from the south pole toward de Gerlache, on the Shackleton rim / connecting ridge",
+    "east_m": -1999.160654952949,
+    "north_m": 57.936824974237695,
+    "lat_deg": -89.93404423484974,
+    "lon_deg_e": 271.66
+  },
+  "south_pole": {
+    "east_m": 0.0,
+    "north_m": 0.0,
+    "lat_deg": -90.0,
+    "lon_deg_e": 0.0
+  },
+  "shackleton_centre": {
+    "east_m": 7688.008321404304,
+    "north_m": -6405.407047171815,
+    "lat_deg": -89.67,
+    "lon_deg_e": 129.8,
+    "rim_radius_m": 10006.733302628794
+  },
+  "data": {
+    "product": "ldem_87s_5mpp_hillshade.tif",
+    "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/87S/ldem_87s_5mpp_hillshade.tif",
+    "product_page": "https://pgda.gsfc.nasa.gov/products/81",
+    "mpp": 5.0,
+    "credit": "Base: NASA/GSFC LOLA, Barker et al. 2021"
+  },
+  "view": {
+    "width_m": 6000.0,
+    "height_m": 3375.0,
+    "display_mpp": 3.125,
+    "center_east_m": -1819.160654952949,
+    "center_north_m": 137.9368249742377,
+    "canvas_px": [
+      1920,
+      1080
+    ]
+  },
+  "sites": [
+    {
+      "name": "Habitat",
+      "id": "habitat",
+      "example": true,
+      "dx": 0.0,
+      "dy": 0.0,
+      "r": 450.0,
+      "radius": 450.0,
+      "east_m": -1999.16,
+      "north_m": 57.94,
+      "xy_m": [
+        -1999.16,
+        57.94
+      ],
+      "lat_deg": -89.934044,
+      "lon_deg_e": 271.66,
+      "color": "#ECF0F5"
+    },
+    {
+      "name": "Landing pad",
+      "id": "landing_pad",
+      "example": true,
+      "dx": -1650.0,
+      "dy": -520.0,
+      "r": 400.0,
+      "radius": 400.0,
+      "east_m": -3649.16,
+      "north_m": -462.06,
+      "xy_m": [
+        -3649.16,
+        -462.06
+      ],
+      "lat_deg": -89.878698,
+      "lon_deg_e": 262.783511,
+      "color": "#ECF0F5"
+    },
+    {
+      "name": "Power",
+      "id": "power",
+      "example": true,
+      "dx": 326.66,
+      "dy": 999.56,
+      "r": 380.0,
+      "radius": 380.0,
+      "east_m": -1672.5,
+      "north_m": 1057.5,
+      "xy_m": [
+        -1672.5,
+        1057.5
+      ],
+      "lat_deg": -89.934744,
+      "lon_deg_e": 302.304635,
+      "color": "#ECF0F5"
+    },
+    {
+      "name": "Depot",
+      "id": "depot",
+      "example": true,
+      "dx": -1480.0,
+      "dy": 1060.0,
+      "r": 380.0,
+      "radius": 380.0,
+      "east_m": -3479.16,
+      "north_m": 1117.94,
+      "xy_m": [
+        -3479.16,
+        1117.94
+      ],
+      "lat_deg": -89.879487,
+      "lon_deg_e": 287.813443,
+      "color": "#ECF0F5"
+    },
+    {
+      "name": "Science",
+      "id": "science",
+      "example": true,
+      "dx": 1218.17,
+      "dy": -448.53,
+      "r": 280.0,
+      "radius": 280.0,
+      "east_m": -780.99,
+      "north_m": -390.59,
+      "xy_m": [
+        -780.99,
+        -390.59
+      ],
+      "lat_deg": -89.971203,
+      "lon_deg_e": 243.429378,
+      "color": "#ECF0F5"
+    }
+  ]
+}

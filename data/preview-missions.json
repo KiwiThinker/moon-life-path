@@ -1,0 +1,3318 @@
+{
+  "meta": {
+    "title": "Moon missions and milestones toward a Moon base",
+    "schema_version": "0.4-public",
+    "source_schema_version": "0.6",
+    "last_checked": "2026-11-11",
+    "display_tracks": [
+      "nasa",
+      "hls",
+      "spacex",
+      "china",
+      "lane"
+    ],
+    "lane_groups": [
+      "india",
+      "russia",
+      "blue_origin",
+      "lockheed",
+      "ispace"
+    ],
+    "entry_count": 67,
+    "ring_count": 4
+  },
+  "rings": [
+    {
+      "id": "ring-artemis-3-leo-docking",
+      "label": "Artemis III: Orion docks with both lander test articles in Earth orbit",
+      "display_tracks": [
+        "nasa",
+        "hls"
+      ],
+      "member_ids": [
+        "artemis-3",
+        "starship-artemis3-test-article",
+        "blue-mk2-artemis3-test-article"
+      ],
+      "basis": "NASA mission architecture: Artemis III demonstrates rendezvous and docking between test versions of landers from each provider and Orion in low Earth orbit.",
+      "basis_label": "SOURCED",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+        }
+      ]
+    },
+    {
+      "id": "ring-artemis-4-crewed-landing",
+      "label": "Artemis IV crewed landing: needs an uncrewed demo landing by the lander used",
+      "display_tracks": [
+        "nasa",
+        "hls"
+      ],
+      "member_ids": [
+        "artemis-4",
+        "starship-hls-uncrewed-demo-landing",
+        "blue-mk2-uncrewed-demo-landing"
+      ],
+      "basis": "NASA contract requirement: both companies must fly an uncrewed demonstration mission with their crewed landers before the near-term Artemis crewed missions.",
+      "basis_label": "SOURCED",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/"
+        }
+      ]
+    },
+    {
+      "id": "ring-moon-base-1-new-glenn",
+      "label": "Moon Base I (Endurance) waits on New Glenn return to flight",
+      "display_tracks": [
+        "nasa",
+        "lane"
+      ],
+      "member_ids": [
+        "moon-base-1-endurance",
+        "new-glenn-return-to-flight"
+      ],
+      "basis": "Architecture dependency: Blue Origin tested Endurance for compatibility with New Glenn; NASA calls MK1 on New Glenn Plan A and ties the MK1 delay to the May New Glenn explosion.",
+      "basis_label": "SOURCED (Blue Origin) + SECONDARY (Aerospace America)",
+      "sources": [
+        {
+          "url": "https://www.blueorigin.com/blue-moon/mark-1"
+        },
+        {
+          "url": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html"
+        }
+      ]
+    },
+    {
+      "id": "ring-blue-mk2-new-glenn",
+      "label": "Blue Moon MK2 Artemis III test article launches on New Glenn",
+      "display_tracks": [
+        "hls",
+        "lane"
+      ],
+      "member_ids": [
+        "blue-mk2-artemis3-test-article",
+        "new-glenn-return-to-flight"
+      ],
+      "basis": "Architecture dependency: NASA HLS schedule (per Messier) has the Artemis III crew docking with Blue Moon launched by New Glenn.",
+      "basis_label": "SECONDARY",
+      "sources": [
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "artemis-1",
+      "title": "Artemis I (uncrewed SLS/Orion test)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Artemis",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2022-11",
+      "target_date_qualifier": null,
+      "target_date_precision": "month",
+      "target_date_earliest": "2022-11-01",
+      "target_date_latest": "2022-11-30",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/humans-in-space/artemis/",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Uncrewed SLS and Orion test flight around the Moon.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/humans-in-space/artemis/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "artemis-2",
+      "title": "Artemis II (crewed lunar flyby)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Artemis",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2026-04-01",
+      "target_date_qualifier": null,
+      "target_date_precision": "day",
+      "target_date_earliest": "2026-04-01",
+      "target_date_latest": "2026-04-01",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/mission/artemis-ii/",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [
+        "artemis-1"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "First crewed Artemis flight: Wiseman, Glover, Koch, Hansen; 1-10 Apr 2026.",
+      "art": {
+        "url": "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_05/SLS_MAF_20260401_ArtemisIILaunch_05~large.jpg",
+        "credit": "NASA (image library, Artemis II launch, 1 Apr 2026)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/mission/artemis-ii/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "artemis-3",
+      "title": "Artemis III (crewed LEO docking test with both lander test articles)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Artemis",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+      "date_history": [
+        {
+          "target_date": "2025-04",
+          "qualifier": "net",
+          "source": "https://www.nasa.gov/news-release/nasa-provides-update-to-astronaut-moon-lander-plans-under-artemis/",
+          "said_on": "2022-03-23"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "artemis-2"
+      ],
+      "converges_with": [
+        "blue-mk2-artemis3-test-article",
+        "starship-artemis3-test-article"
+      ],
+      "landing_site": "low Earth orbit",
+      "summary": "Planned 14-day Earth-orbit mission: Orion docks with a Blue Moon MK2 test article, then a Starship V3 test article. No landing. Crew Bresnik, Parmitano, Douglas, Rubio.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/10/2-artemis-iii-con-ops-oct2026.jpg",
+        "credit": "NASA (Artemis III concept of operations graphic)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-marches-toward-artemis-iii-mission-in-2027-names-crew-members/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/mission/artemis-iii/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/artemis/when-will-spacex-and-blue-origin-fly-to-the-moon-nasa-reveals-lunar-lander-timelines-and-an-artemis-iii-update",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "artemis-4",
+      "title": "Artemis IV (first Artemis crewed landing; lander TBD)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Artemis",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "artemis-3",
+        "starship-hls-uncrewed-demo-landing",
+        "blue-mk2-uncrewed-demo-landing"
+      ],
+      "converges_with": [
+        "starship-hls-uncrewed-demo-landing",
+        "blue-mk2-uncrewed-demo-landing"
+      ],
+      "landing_site": "lunar South Pole region",
+      "summary": "First crewed landing near the South Pole; NASA will pick Starship HLS or Blue Moon MK2 based on readiness.",
+      "art": {
+        "url": "https://images-assets.nasa.gov/image/Artemis%20IV%20Blue%20Origin%20Concept%20of%20Operations/Artemis%20IV%20Blue%20Origin%20Concept%20of%20Operations~large.jpg",
+        "credit": "NASA (image library, Artemis IV Blue Origin concept of operations)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "artemis-5",
+      "title": "Artemis V (second crewed landing; lander TBD)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Artemis",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/wp-content/uploads/2026/03/ignition.pdf",
+      "date_history": [
+        {
+          "target_date": "2029",
+          "qualifier": null,
+          "source": "https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-second-artemis-lunar-lander-provider/",
+          "said_on": "2023-05-19"
+        }
+      ],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "artemis-4"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Second crewed landing. Originally Blue Moon's crewed demo in 2029.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ignition.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-second-artemis-lunar-lander-provider/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "gateway",
+      "title": "Gateway lunar orbital station",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Artemis",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": null,
+      "target_date_qualifier": null,
+      "target_date_precision": "unknown",
+      "target_date_earliest": "2026-03-24",
+      "target_date_latest": null,
+      "date_label": "Unknown",
+      "date_source": null,
+      "date_history": [
+        {
+          "target_date": "2027",
+          "qualifier": "net",
+          "source": "https://www.nasa.gov/mission/gateway/",
+          "said_on": "live page"
+        }
+      ],
+      "status": "paused",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Paused \"in its current form\" (Ignition, 24 Mar 2026); equipment to be repurposed. NASA's page still says NET 2027.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/03/gateway-full-configuration-hero-image-121123.png",
+        "credit": "NASA (Gateway full configuration; pre-pause art, 34 MB PNG)",
+        "official": true,
+        "flag": "pre-pause configuration art"
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ignition.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/mission/gateway/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasaspaceflight.com/2026/03/nasa-moon-base-pivots-gateway/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "moon-base-phase-1",
+      "title": "Moon Base Phase One (Now-2029)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2026/2029",
+      "target_date_qualifier": null,
+      "target_date_precision": "range",
+      "target_date_earliest": "2026-01-01",
+      "target_date_latest": "2029-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/moonbase-about/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Phase One (Now-2029): about 4 t, up to 21 landings (NASA fact sheet).",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/05/south-pole-lights-comp-v5-1.png",
+        "credit": "NASA (lunar South Pole rendering)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/moonbase-about/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/building-the-moon-base-1.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "moon-base-phase-2",
+      "title": "Moon Base Phase Two (2029-2032)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2029/2032",
+      "target_date_qualifier": null,
+      "target_date_precision": "range",
+      "target_date_earliest": "2029-01-01",
+      "target_date_latest": "2032-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/moonbase-about/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "moon-base-phase-1"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Phase Two (2029-2032): up to 60 t, up to 24 landings (NASA fact sheet).",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/moonbase-about/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/building-the-moon-base-1.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "moon-base-phase-3",
+      "title": "Moon Base Phase Three (2032 and beyond)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2032",
+      "target_date_qualifier": "net",
+      "target_date_precision": "year",
+      "target_date_earliest": "2032-01-01",
+      "target_date_latest": null,
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/moonbase-about/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "moon-base-phase-2"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Phase Three (2032 and beyond): up to 38 t per year (NASA fact sheet).",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/11/moon-base-artists-concept.jpg",
+        "credit": "NASA (Moon Base artist's concept)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/moonbase-about/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/building-the-moon-base-1.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "peregrine-1",
+      "title": "Peregrine Mission One (CLPS)",
+      "agency_or_company": "Astrobotic",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2024",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2024-01-01",
+      "target_date_latest": "2024-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "failure",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Launched; propulsion anomaly prevented a lunar landing.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "im-1",
+      "title": "IM-1 Odysseus (CLPS)",
+      "agency_or_company": "Intuitive Machines",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2024",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2024-01-01",
+      "target_date_latest": "2024-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "Malapert A",
+      "summary": "Delivered six NASA payloads to Malapert A.",
+      "art": {
+        "url": "https://images-assets.nasa.gov/image/IM_00309/IM_00309~medium.jpg",
+        "credit": "NASA image library (Intuitive Machines Nova-C)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "blue-ghost-1",
+      "title": "Blue Ghost Mission 1 (CLPS)",
+      "agency_or_company": "Firefly Aerospace",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2025",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2025-01-01",
+      "target_date_latest": "2025-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "Mare Crisium",
+      "summary": "Delivered 10 payloads to Mare Crisium.",
+      "art": {
+        "url": "https://images-assets.nasa.gov/image/KSC-20250115-PH-FMX01_0004/KSC-20250115-PH-FMX01_0004~medium.jpg",
+        "credit": "NASA (Blue Ghost Mission 1 launch)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "im-2",
+      "title": "IM-2 Athena (CLPS)",
+      "agency_or_company": "Intuitive Machines",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2025",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2025-01-01",
+      "target_date_latest": "2025-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "Mons Mouton",
+      "summary": "Delivered PRIME-1 and a retroreflector to Mons Mouton.",
+      "art": {
+        "url": "https://images-assets.nasa.gov/image/KSC-20250226-PH-CSH01_0002/KSC-20250226-PH-CSH01_0002~medium.jpg",
+        "credit": "NASA (IM-2 launch)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "moon-base-1-endurance",
+      "title": "Moon Base I: Blue Moon MK1-101 Endurance (CLPS)",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027-H1",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-06-30",
+      "date_label": "SECONDARY",
+      "date_source": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+      "date_history": [
+        {
+          "target_date": "2026-H2",
+          "qualifier": "net",
+          "source": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "said_on": "2026-05-26"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "new-glenn-return-to-flight"
+      ],
+      "converges_with": [
+        "new-glenn-return-to-flight"
+      ],
+      "landing_site": "Shackleton Connecting Ridge",
+      "summary": "First Blue Moon MK1 cargo lander; SCALPSS and a retroreflector; pathfinder for MK2 and VIPER.",
+      "art": {
+        "url": "https://d1o72l87sylvqg.cloudfront.net/redstone/BlueMoon-MK1_Mission-101-Endurance.png",
+        "credit": "Blue Origin",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.blueorigin.com/blue-moon/mark-1",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-12"
+    },
+    {
+      "id": "moon-base-2-griffin-1",
+      "title": "Moon Base II: Griffin Mission One (CLPS)",
+      "agency_or_company": "Astrobotic (Voyager Technologies)",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027-01",
+      "target_date_qualifier": null,
+      "target_date_precision": "month",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-01-31",
+      "date_label": "SOURCED",
+      "date_source": "https://x.com/voyagertech_/status/2127764925699240145",
+      "date_history": [
+        {
+          "target_date": "2026",
+          "qualifier": null,
+          "source": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "said_on": "2026-05-26"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Griffin lander with Astrolab's FLIP rover.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://x.com/voyagertech_/status/2127764925699240145",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://voyagertechnologies.com/insights/delivering-the-moon-base/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "moon-base-3-im-3",
+      "title": "Moon Base III: IM-3 Nova-C Trinity (CLPS)",
+      "agency_or_company": "Intuitive Machines",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027-H1",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-06-30",
+      "date_label": "SOURCED",
+      "date_source": "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results",
+      "date_history": [
+        {
+          "target_date": "2026",
+          "qualifier": null,
+          "source": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "said_on": "2026-05-26"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "Reiner Gamma",
+      "summary": "Lunar Vertex investigation at a lunar swirl.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/intuitive-machines-lunr-q3-2026-earnings-call-transcript/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "blue-ghost-2",
+      "title": "Blue Ghost Mission 2 (CLPS, far side)",
+      "agency_or_company": "Firefly Aerospace",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027-H2",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2027-07-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+      "date_history": [
+        {
+          "target_date": "2026",
+          "qualifier": null,
+          "source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "said_on": "2026-10-21"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "lunar far side",
+      "summary": "Two NASA payloads to the far side plus an ESA relay satellite.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "viper",
+      "title": "VIPER on Blue Moon MK1-102 (CLPS CS-7)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "moon-base-1-endurance"
+      ],
+      "converges_with": [
+        "moon-base-1-endurance"
+      ],
+      "landing_site": "Mons Mouton",
+      "summary": "Water-ice prospecting rover, 100-day mission, revived after the 2024 cancellation.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2025/09/mk1-viper-render100.jpg",
+        "credit": "Blue Origin (render on NASA release 25-064)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-selects-blue-origin-to-deliver-viper-rover-to-moons-south-pole/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://science.nasa.gov/mission/viper/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.blueorigin.com/blue-moon/mark-1",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "im-4",
+      "title": "IM-4 (CLPS)",
+      "agency_or_company": "Intuitive Machines",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "Mons Mouton",
+      "summary": "Six NASA payloads to Mons Mouton.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "blue-ghost-3",
+      "title": "Blue Ghost Mission 3 (CLPS)",
+      "agency_or_company": "Firefly Aerospace",
+      "country": "US",
+      "programme": "CLPS",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "Gruithuisen Domes",
+      "summary": "Six NASA payloads to the Gruithuisen Domes.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/reference/commercial-lunar-payload-services/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "ltv-delivery-mk1-103",
+      "title": "Lunar Terrain Vehicle on Blue Moon MK1-103 (CLPS CX-2)",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": "by",
+      "target_date_precision": "year",
+      "target_date_earliest": "2026-11-11",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/moonbase-phases/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "moon-base-1-endurance"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Deliver one of the two crewed LTVs (Astrolab CLV-1, Lunar Outpost Pegasus); which rover rides on MK1-103 is Unknown.",
+      "art": {
+        "url": "https://d1o72l87sylvqg.cloudfront.net/redstone/BlueMoon-MK1_Mission103-4.png",
+        "credit": "Blue Origin",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.blueorigin.com/blue-moon/mark-1",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/moonbase-phases/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-12"
+    },
+    {
+      "id": "ltv-delivery-mk1-104",
+      "title": "Lunar Terrain Vehicle on Blue Moon MK1-104 (CLPS CX-2)",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": "by",
+      "target_date_precision": "year",
+      "target_date_earliest": "2026-11-11",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/moonbase-phases/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "moon-base-1-endurance"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Deliver one of the two crewed LTVs (Astrolab CLV-1, Lunar Outpost Pegasus); which rover rides on MK1-104 is Unknown.",
+      "art": {
+        "url": "https://d1o72l87sylvqg.cloudfront.net/redstone/BlueMoon-MK1_Mission103-4.png",
+        "credit": "Blue Origin",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.blueorigin.com/blue-moon/mark-1",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/moonbase-phases/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-12"
+    },
+    {
+      "id": "promise",
+      "title": "PROMISE nuclear-powered rover on Blue Moon MK1",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028-H2",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2028-07-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "moon-base-1-endurance"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "JPL rover from Curiosity/Perseverance spares; 18-month mission; $94M + $140M option delivery.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/11/promise-7.jpg",
+        "credit": "NASA/JPL-Caltech (PROMISE page image)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/mission/promise/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "clps-late-2028-four",
+      "title": "Four CLPS deliveries awarded 30 Jun 2026 (Astrobotic x2, Firefly, Intuitive Machines)",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "CLPS / Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028-H2",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2028-07-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Nearly $600M for four landings with SCALPSS and other payloads.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/06/rovers.jpg",
+        "credit": "Astrobotic/Intuitive Machines/Firefly (on NASA release 26-053)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "moonfall",
+      "title": "MoonFall hopper drones",
+      "agency_or_company": "NASA",
+      "country": "US",
+      "programme": "Moon Base",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "lunar South Pole region",
+      "summary": "Four propulsive drones to survey landing sites; Firefly builds the transport spacecraft.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-12"
+    },
+    {
+      "id": "spacex-cislunar-comms-demo",
+      "title": "Cislunar Communications Deployment Demonstration (Starship)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Moon Base",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "ship-to-ship-propellant-transfer"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "SpaceX launches communications satellites on a Starship to cislunar space.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "jaxa-pressurized-rover-starship",
+      "title": "JAXA pressurized rover delivered by Starship cargo lander",
+      "agency_or_company": "NASA / JAXA / SpaceX",
+      "country": "US/JP",
+      "programme": "Artemis / Moon Base",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2032",
+      "target_date_qualifier": "fy_net",
+      "target_date_precision": "range",
+      "target_date_earliest": "2031-10-01",
+      "target_date_latest": null,
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/news-release/nasa-plans-to-assign-missions-for-two-future-artemis-cargo-landers/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "starship-hls-uncrewed-demo-landing"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Large-cargo Starship demonstration carrying JAXA's pressurized rover.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2024/11/human-lunar-landing-systems-cargo-variants-conceptual-renderings.jpg",
+        "credit": "SpaceX/Blue Origin (on NASA release 24-143)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-plans-to-assign-missions-for-two-future-artemis-cargo-landers/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ignition.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "blue-moon-habitat-delivery",
+      "title": "Lunar surface habitat delivered by Blue Moon cargo lander",
+      "agency_or_company": "NASA / Blue Origin",
+      "country": "US",
+      "programme": "Artemis / Moon Base",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2033",
+      "target_date_qualifier": "fy_net",
+      "target_date_precision": "range",
+      "target_date_earliest": "2032-10-01",
+      "target_date_latest": null,
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/news-release/nasa-plans-to-assign-missions-for-two-future-artemis-cargo-landers/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "blue-mk2-uncrewed-demo-landing"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Large-cargo Blue Moon demonstration delivering a habitat.",
+      "art": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2024/11/human-lunar-landing-systems-cargo-variants-conceptual-renderings.jpg",
+        "credit": "SpaceX/Blue Origin (on NASA release 24-143)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-plans-to-assign-missions-for-two-future-artemis-cargo-landers/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "starship-flight-15-ship-catch",
+      "title": "Starship Flight 15: first ship catch (booster lost)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Starship",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "spacex",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2026-11-13",
+      "target_date_qualifier": null,
+      "target_date_precision": "day",
+      "target_date_earliest": "2026-11-13",
+      "target_date_latest": "2026-11-13",
+      "date_label": "SOURCED",
+      "date_source": "https://www.spacex.com/launches/starship-flight-15",
+      "date_utc": "2026-11-13T22:47:00Z",
+      "date_utc_basis": "SECONDARY: reported by Space.com and Spaceflight Now (minute precision); SpaceX liftoff post at 22:48:55 UTC; SpaceX window opened 22:45 UTC.",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Flown. Ship 42 was caught by the tower at Starbase (SpaceX: \"Mechazilla catches Starship!\", 21:21:41 UTC 14 Nov = 10:21 NZDT 15 Nov 2026), the first Starship upper-stage catch. 26 Starlink V3 deployed. The Super Heavy booster did not return: it \"diverted to an offshore splashdown in the Gulf\" (Musk: \"booster loss\").",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.spacex.com/launches/starship-flight-15",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.spacex.com/updates/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2121374779680964991",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2121376372576915909",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2121715216597827756",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2121044579470233638",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2121648438144024943",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-15"
+    },
+    {
+      "id": "starship-long-duration-flight",
+      "title": "Starship long-duration flight test (HLS milestone)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Starship HLS",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027-Q1",
+      "target_date_qualifier": null,
+      "target_date_precision": "quarter",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-03-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+      "date_history": [
+        {
+          "target_date": "2026",
+          "qualifier": null,
+          "source": "https://www.spacex.com/updates/",
+          "said_on": "2025-10-30"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Long-duration orbital flight tied to the HLS contract.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_rendezvous.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.spacex.com/updates/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "ship-to-ship-propellant-transfer",
+      "title": "Ship-to-ship propellant transfer demonstration (2 Starships)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Starship HLS",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027-Q1",
+      "target_date_qualifier": null,
+      "target_date_precision": "quarter",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-03-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+      "date_history": [
+        {
+          "target_date": "2026",
+          "qualifier": null,
+          "source": "https://www.spacex.com/updates/",
+          "said_on": "2025-10-30"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "starship-flight-15-ship-catch"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "First cryogenic transfer between two Starships in Earth orbit.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_in_space_refilling.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.spacex.com/updates/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/artemis/when-will-spacex-and-blue-origin-fly-to-the-moon-nasa-reveals-lunar-lander-timelines-and-an-artemis-iii-update",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "starship-artemis3-test-article",
+      "title": "Starship V3 lander test article docks with Orion (Artemis III)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Artemis / Starship HLS",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [
+        "artemis-3",
+        "blue-mk2-artemis3-test-article"
+      ],
+      "landing_site": "low Earth orbit",
+      "summary": "Docking test of up to two hours; crew does not enter Starship.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_rendezvous.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "starship-first-tanker-flight",
+      "title": "First Starship tanker launch for the uncrewed HLS demo",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Starship HLS",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027-Q3",
+      "target_date_qualifier": null,
+      "target_date_precision": "quarter",
+      "target_date_earliest": "2027-07-01",
+      "target_date_latest": "2027-09-30",
+      "date_label": "SECONDARY",
+      "date_source": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "ship-to-ship-propellant-transfer"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Tanker Starships deliver propellant to the depot.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_tanker.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.spacex.com/humanspaceflight/moon/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "starship-propellant-depot",
+      "title": "Starship propellant depot operating in Earth orbit",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Starship HLS",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027-H2",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2027-07-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "DERIVED",
+      "date_source": null,
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [
+        "starship-first-tanker-flight"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Depot Starship aggregates propellant from tankers and fuels the lander.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_depot.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.spacex.com/humanspaceflight/moon/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "starship-hls-uncrewed-demo-landing",
+      "title": "Uncrewed Starship HLS lunar demo landing",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "Starship HLS",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027-Q4",
+      "target_date_qualifier": null,
+      "target_date_precision": "quarter",
+      "target_date_earliest": "2027-10-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "starship-propellant-depot",
+        "starship-artemis3-test-article"
+      ],
+      "converges_with": [
+        "artemis-4",
+        "blue-mk2-uncrewed-demo-landing"
+      ],
+      "landing_site": "Moon (site not published)",
+      "summary": "Required uncrewed demo before any Starship crewed landing; also demonstrates propellant aggregation.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_lander.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/reference/human-landing-systems/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/artemis/when-will-spacex-and-blue-origin-fly-to-the-moon-nasa-reveals-lunar-lander-timelines-and-an-artemis-iii-update",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "spacex-lunar-cargo-service",
+      "title": "Commercial Starship lunar cargo flights ($100M per tonne)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "SpaceX independent",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "spacex",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2028",
+      "target_date_qualifier": "net",
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": null,
+      "date_label": "SOURCED",
+      "date_source": "https://www.spacex.com/humanspaceflight/moon/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "starship-hls-uncrewed-demo-landing"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Cargo to the lunar surface NET 2028 at $100M/t; up to 100 t with refilling.",
+      "art": {
+        "url": "https://www.spacex.com/assets/images/human-spaceflight/moon/hls_lander.jpg",
+        "credit": "SpaceX",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.spacex.com/humanspaceflight/moon/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "astrolab-flex-lumis-starship",
+      "title": "Astrolab FLEX mission with first LUMIS node on Starship",
+      "agency_or_company": "Astrolab / SpaceX",
+      "country": "US",
+      "programme": "SpaceX independent",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "spacex",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.astrolab.space/2026/11/04/astrolab-unveils-lumis-power-and-communications-node-for-lunar-operations/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "spacex-lunar-cargo-service"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Commercial FLEX rover mission carrying the first LUMIS power/comms node.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.astrolab.space/2026/11/04/astrolab-unveils-lumis-power-and-communications-node-for-lunar-operations/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "ispace-starship-cargo",
+      "title": "ispace 500 kg payload service on Starship",
+      "agency_or_company": "ispace / SpaceX",
+      "country": "JP/US",
+      "programme": "SpaceX independent",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "spacex",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2030",
+      "target_date_qualifier": "net",
+      "target_date_precision": "year",
+      "target_date_earliest": "2030-01-01",
+      "target_date_latest": null,
+      "date_label": "SOURCED",
+      "date_source": "https://www.ispace-inc.com/wp-content/uploads/2026/07/Notice-Regarding-Launch-of-Lunar-Transportation-Service-Utilizing-Starship-Payload-Cargo-Space-Provided-by-SpaceX-1.pdf",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "spacex-lunar-cargo-service"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "ispace bought 500 kg on Starship (US$50M) for small customers; \"as early as 2030\".",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.ispace-inc.com/wp-content/uploads/2026/07/Notice-Regarding-Launch-of-Lunar-Transportation-Service-Utilizing-Starship-Payload-Cargo-Space-Provided-by-SpaceX-1.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "starship-tito-circumlunar",
+      "title": "First commercial crewed Starship flight around the Moon (Titos, Chun Wang)",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "SpaceX independent",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "spacex",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": null,
+      "target_date_qualifier": null,
+      "target_date_precision": "unknown",
+      "target_date_earliest": "2026-05-21",
+      "target_date_latest": null,
+      "date_label": "Unknown",
+      "date_source": null,
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [
+        "ship-to-ship-propellant-transfer"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Week-long circumlunar flyby within 200 km of the surface; no date published.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.spacex.com/updates/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "spacex-moon-city",
+      "title": "SpaceX \"self-growing city on the Moon\"",
+      "agency_or_company": "SpaceX",
+      "country": "US",
+      "programme": "SpaceX independent",
+      "actor": "spacex",
+      "track": "spacex",
+      "display_track": "spacex",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2026/2036",
+      "target_date_qualifier": null,
+      "target_date_precision": "range",
+      "target_date_earliest": "2026-01-01",
+      "target_date_latest": "2036-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://x.com/elonmusk/status/2020640004628742577",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [
+        "spacex-lunar-cargo-service"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Musk: \"potentially\" achievable \"in less than 10 years\"; ultimately \"millions of tons\"; a lunar mass driver idea (no date).",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2020640004628742577",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2034709008029020207",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2116526323938328597",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "new-glenn-return-to-flight",
+      "title": "New Glenn return to flight after the May 2026 pad explosion",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "New Glenn",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "lane",
+      "lane_group": "blue_origin",
+      "type": "milestone",
+      "target_date": "2027-01",
+      "target_date_qualifier": null,
+      "target_date_precision": "month",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-01-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html",
+      "date_history": [
+        {
+          "target_date": "2026-Q4",
+          "qualifier": null,
+          "source": "https://ntrs.nasa.gov/api/citations/20260009199/downloads/HLS%20IAC%202026%20Presentation%20FINAL.pdf",
+          "said_on": "2026-10-09"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [
+        "moon-base-1-endurance",
+        "blue-mk2-artemis3-test-article"
+      ],
+      "landing_site": null,
+      "summary": "Return to flight slipped to January 2027 (Limp memo, via CNBC).",
+      "art": {
+        "url": "https://d1o72l87sylvqg.cloudfront.net/redstone/BlueMoon-MK1_hero-bg-dark.jpg",
+        "credit": "Blue Origin",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.usatoday.com/story/tech/space/2026/12/02/blue-origin-new-glenn-2027-flight-explosion/93030146007/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.blueorigin.com/news/gs1-3-hotfire-updates",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "blue-mk2-artemis3-test-article",
+      "title": "Blue Moon MK2 test article docks with Orion (Artemis III)",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "Artemis / Blue Moon HLS",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "new-glenn-return-to-flight"
+      ],
+      "converges_with": [
+        "artemis-3",
+        "starship-artemis3-test-article",
+        "new-glenn-return-to-flight"
+      ],
+      "landing_site": "low Earth orbit",
+      "summary": "Launches first, waits up to 30 days; crew enters it during about two days docked.",
+      "art": {
+        "url": "https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~large.jpg",
+        "credit": "Blue Origin (NASA image library)",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "new-glenn-9x4-first-flight",
+      "title": "First flight of uprated New Glenn 9x4",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "New Glenn",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "lane",
+      "lane_group": "blue_origin",
+      "type": "milestone",
+      "target_date": "2027-Q4",
+      "target_date_qualifier": null,
+      "target_date_precision": "quarter",
+      "target_date_earliest": "2027-10-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://ntrs.nasa.gov/api/citations/20260009199/downloads/HLS%20IAC%202026%20Presentation%20FINAL.pdf",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "new-glenn-return-to-flight"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Uprated New Glenn with four second-stage engines; MK1 capacity grows on 9x4.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.blueorigin.com/blue-moon/mark-1",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://ntrs.nasa.gov/api/citations/20260009199/downloads/HLS%20IAC%202026%20Presentation%20FINAL.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-12"
+    },
+    {
+      "id": "blue-mk2-uncrewed-demo-landing",
+      "title": "Uncrewed Blue Moon MK2 demo landing (with transfer stages)",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "Blue Moon HLS",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "hls",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2028-Q1",
+      "target_date_qualifier": null,
+      "target_date_precision": "quarter",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-03-31",
+      "date_label": "SOURCED",
+      "date_source": "https://ntrs.nasa.gov/api/citations/20260009199/downloads/HLS%20IAC%202026%20Presentation%20FINAL.pdf",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [
+        "moon-base-1-endurance",
+        "new-glenn-9x4-first-flight"
+      ],
+      "converges_with": [
+        "artemis-4",
+        "starship-hls-uncrewed-demo-landing"
+      ],
+      "landing_site": "lunar South Pole region",
+      "summary": "Full mission profile demo before any crewed Blue Moon landing.",
+      "art": {
+        "url": "https://d1o72l87sylvqg.cloudfront.net/redstone/BlueMoon-Main_MK2_Hero_2026-09_3840x2460.png",
+        "credit": "Blue Origin",
+        "official": true,
+        "flag": null
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-second-artemis-lunar-lander-provider/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/artemis/when-will-spacex-and-blue-origin-fly-to-the-moon-nasa-reveals-lunar-lander-timelines-and-an-artemis-iii-update",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://ntrs.nasa.gov/api/citations/20260009199/downloads/HLS%20IAC%202026%20Presentation%20FINAL.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-12"
+    },
+    {
+      "id": "blue-commercial-lunar-2028",
+      "title": "Blue Origin first commercial lunar customer mission",
+      "agency_or_company": "Blue Origin",
+      "country": "US",
+      "programme": "Blue Moon (commercial)",
+      "actor": "blue_origin",
+      "track": "blue_origin",
+      "display_track": "lane",
+      "lane_group": "blue_origin",
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "moon-base-1-endurance"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Limp: Blue Origin has its first customer for a lunar mission, flying in 2028. Customer not named.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "lockheed-mccandless-lander",
+      "title": "Lockheed Martin McCandless lander (CLPS 2 eligible)",
+      "agency_or_company": "Lockheed Martin",
+      "country": "US",
+      "programme": "CLPS 2",
+      "actor": "lockheed",
+      "track": "lockheed",
+      "display_track": "lane",
+      "lane_group": "lockheed",
+      "type": "mission",
+      "target_date": null,
+      "target_date_qualifier": null,
+      "target_date_precision": "unknown",
+      "target_date_earliest": "2026-11-07",
+      "target_date_latest": null,
+      "date_label": "Unknown",
+      "date_source": null,
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Up to 350 kg lander; Lockheed is one of eight CLPS 2 companies. No mission or date.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://cdn2.hubspot.net/hubfs/517792/Space/McCandless_Lander_User_Guide_Release1.pdf",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "lm10-mengzhou-abort-test",
+      "title": "Long March 10 low-altitude test with Mengzhou max-Q abort",
+      "agency_or_company": "CMSA",
+      "country": "CN",
+      "programme": "China crewed lunar",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2026-02-11",
+      "target_date_qualifier": null,
+      "target_date_precision": "day",
+      "target_date_earliest": "2026-02-11",
+      "target_date_latest": "2026-02-11",
+      "date_label": "SECONDARY",
+      "date_source": "https://news.cgtn.com/news/2026-11-01/China-unveils-detailed-two-launch-plan-for-first-manned-moon-landing-1RIAlmmOVgI/p.html",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "success",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Completed test of the rocket and the crew escape system.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://news.cgtn.com/news/2026-11-01/China-unveils-detailed-two-launch-plan-for-first-manned-moon-landing-1RIAlmmOVgI/p.html",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "mengzhou-lm10a-uncrewed-leo",
+      "title": "Uncrewed Mengzhou on Long March 10A to low Earth orbit",
+      "agency_or_company": "CMSA",
+      "country": "CN",
+      "programme": "China crewed lunar",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2027-H1",
+      "target_date_qualifier": null,
+      "target_date_precision": "half",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-06-30",
+      "date_label": "SECONDARY",
+      "date_source": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "lm10-mengzhou-abort-test"
+      ],
+      "converges_with": [],
+      "landing_site": "low Earth orbit",
+      "summary": "First flight of Long March 10A with Mengzhou.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/astronomy/moon/china-lays-out-plans-to-land-astronauts-on-the-moon-before-2030-can-nasa-still-win-this-race",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "lanyue-uncrewed-landing-test",
+      "title": "Uncrewed Lanyue lunar descent and ascent test (Long March 10)",
+      "agency_or_company": "CMSA",
+      "country": "CN",
+      "programme": "China crewed lunar",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "mengzhou-lm10a-uncrewed-leo"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "First Long March 10 flight; Lanyue lands and lifts off uncrewed.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/astronomy/moon/china-lays-out-plans-to-land-astronauts-on-the-moon-before-2030-can-nasa-still-win-this-race",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "china-lunar-orbit-rehearsal",
+      "title": "Dual-launch Mengzhou + Lanyue lunar-orbit docking rehearsal",
+      "agency_or_company": "CMSA",
+      "country": "CN",
+      "programme": "China crewed lunar",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2029",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2029-01-01",
+      "target_date_latest": "2029-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "lanyue-uncrewed-landing-test"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Full uncrewed rehearsal of the two-launch, lunar-orbit-rendezvous architecture.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/astronomy/moon/china-lays-out-plans-to-land-astronauts-on-the-moon-before-2030-can-nasa-still-win-this-race",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://news.cgtn.com/news/2026-11-01/China-unveils-detailed-two-launch-plan-for-first-manned-moon-landing-1RIAlmmOVgI/p.html",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "china-crewed-landing",
+      "title": "China first crewed lunar landing (Mengzhou + Lanyue)",
+      "agency_or_company": "CMSA",
+      "country": "CN",
+      "programme": "China crewed lunar",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2030",
+      "target_date_qualifier": "before",
+      "target_date_precision": "year",
+      "target_date_earliest": "2026-11-11",
+      "target_date_latest": "2029-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://english.www.gov.cn/english.www.gov.cn/news/202504/23/content_WS680856d7c6d0868f4e8f1fe1.html",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "china-lunar-orbit-rehearsal"
+      ],
+      "converges_with": [],
+      "landing_site": "Unknown",
+      "summary": "Three crew on Mengzhou, two land in Lanyue (SECONDARY detail).",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://english.www.gov.cn/english.www.gov.cn/news/202504/23/content_WS680856d7c6d0868f4e8f1fe1.html",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://news.cgtn.com/news/2026-11-01/China-unveils-detailed-two-launch-plan-for-first-manned-moon-landing-1RIAlmmOVgI/p.html",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.space.com/astronomy/moon/china-lays-out-plans-to-land-astronauts-on-the-moon-before-2030-can-nasa-still-win-this-race",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "change-7",
+      "title": "Chang'e-7 (south pole orbiter, lander, rover, hopper)",
+      "agency_or_company": "CNSA / CMSA",
+      "country": "CN",
+      "programme": "Chang'e / ILRS",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2027",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2027-01-01",
+      "target_date_latest": "2027-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://spacenews.com/china-delays-change-7-lunar-south-pole-landing-mission-launch/",
+      "date_history": [
+        {
+          "target_date": "2026-08",
+          "qualifier": null,
+          "source": "https://english.news.cn/20260823/c9f7c3ca36c94a26a6a3ffc09e7a810d/c.html",
+          "said_on": "2026-08-23"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "lunar south pole region",
+      "summary": "Postponed hours before its Aug 2026 window; no new date announced.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://english.news.cn/20260823/c9f7c3ca36c94a26a6a3ffc09e7a810d/c.html",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://spacenews.com/china-delays-change-7-lunar-south-pole-landing-mission-launch/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670293/content.html",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "change-8",
+      "title": "Chang'e-8 (ISRU experiments, Leibnitz-Beta Plateau)",
+      "agency_or_company": "CNSA",
+      "country": "CN",
+      "programme": "Chang'e / ILRS",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2029",
+      "target_date_qualifier": "around",
+      "target_date_precision": "year",
+      "target_date_earliest": "2029-01-01",
+      "target_date_latest": "2029-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670293/content.html",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "change-7"
+      ],
+      "converges_with": [],
+      "landing_site": "Leibnitz-Beta Plateau",
+      "summary": "Carries payloads from 11 countries/regions and one organisation.",
+      "art": {
+        "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670293/part/10670297.png",
+        "credit": "CNSA/CLEP (image on the Chang'e-8 article; shows an earlier Chang'e lander, not this mission)",
+        "official": true,
+        "flag": "illustrative only: not this mission"
+      },
+      "sources": [
+        {
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670293/content.html",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670333/content.html",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "ilrs-basic-model",
+      "title": "ILRS basic model at the lunar south pole",
+      "agency_or_company": "CNSA (with partners)",
+      "country": "CN",
+      "programme": "ILRS",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2035",
+      "target_date_qualifier": "by",
+      "target_date_precision": "year",
+      "target_date_earliest": "2026-11-11",
+      "target_date_latest": "2035-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670333/content.html",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "change-8"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar south pole region",
+      "summary": "Basic International Lunar Research Station; 17 countries/organisations joined.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670333/content.html",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "ilrs-extended-model",
+      "title": "ILRS extended model",
+      "agency_or_company": "CNSA (with partners)",
+      "country": "CN",
+      "programme": "ILRS",
+      "actor": "china",
+      "track": "china",
+      "display_track": "china",
+      "lane_group": null,
+      "type": "milestone",
+      "target_date": "2040/2049",
+      "target_date_qualifier": null,
+      "target_date_precision": "range",
+      "target_date_earliest": "2040-01-01",
+      "target_date_latest": "2049-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670333/content.html",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "ilrs-basic-model"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Extended model \"in the 2040s\".",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670333/content.html",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "luna-25",
+      "title": "Luna 25",
+      "agency_or_company": "Roscosmos",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2023-08",
+      "target_date_qualifier": null,
+      "target_date_precision": "month",
+      "target_date_earliest": "2023-08-01",
+      "target_date_latest": "2023-08-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+      "date_history": [],
+      "status": "completed",
+      "outcome": "failure",
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Crashed during its landing attempt.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://english.elpais.com/science-tech/2026-04-09/russia-drops-out-of-the-race-to-the-moon-and-postpones-the-launch-of-its-next-spacecraft-to-2028.html",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "luna-26",
+      "title": "Luna 26 polar orbiter",
+      "agency_or_company": "Roscosmos / IKI",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://interfax.com/newsroom/top-stories/113389/",
+      "date_history": [
+        {
+          "target_date": "2023",
+          "qualifier": null,
+          "source": "https://english.elpais.com/science-tech/2026-04-09/russia-drops-out-of-the-race-to-the-moon-and-postpones-the-launch-of-its-next-spacecraft-to-2028.html",
+          "said_on": "original plan"
+        },
+        {
+          "target_date": "2027",
+          "qualifier": null,
+          "source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "said_on": "2023-12"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Orbiter to map the Moon and relay for the Luna 27 landers. TENTATIVE.",
+      "art": {
+        "url": "https://iki.cosmos.ru/sites/default/files/styles/scale_800x400/public/img/missions/cropped-LROA-5.png",
+        "credit": "IKI RAN (Luna-26 mission page image; subject inferred from placement)",
+        "official": true,
+        "flag": "not Roscosmos; subject inferred"
+      },
+      "sources": [
+        {
+          "url": "https://interfax.com/newsroom/top-stories/113389/",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://english.elpais.com/science-tech/2026-04-09/russia-drops-out-of-the-race-to-the-moon-and-postpones-the-launch-of-its-next-spacecraft-to-2028.html",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://iki.cosmos.ru/research/missions/luna-26",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "luna-27a",
+      "title": "Luna 27A (Luna-27.1) lander",
+      "agency_or_company": "Roscosmos / IKI",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2029",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2029-01-01",
+      "target_date_latest": "2029-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://iki.cosmos.ru/research/missions/luna-26",
+      "date_history": [
+        {
+          "target_date": "2028",
+          "qualifier": null,
+          "source": "https://interfax.com/newsroom/top-stories/113389/",
+          "said_on": "2025-08-11"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "luna-26"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar pole (north or south; not specified per lander)",
+      "summary": "Polar lander. TENTATIVE.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://iki.cosmos.ru/research/missions/luna-26",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://interfax.com/newsroom/top-stories/113389/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "luna-27b",
+      "title": "Luna 27B (Luna-27.2) lander",
+      "agency_or_company": "Roscosmos / IKI",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2030",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2030-01-01",
+      "target_date_latest": "2030-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://iki.cosmos.ru/research/missions/luna-26",
+      "date_history": [
+        {
+          "target_date": "2028",
+          "qualifier": null,
+          "source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "said_on": "2023-12"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "luna-26"
+      ],
+      "converges_with": [],
+      "landing_site": "lunar pole (not specified per lander)",
+      "summary": "Second polar lander. TENTATIVE.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://iki.cosmos.ru/research/missions/luna-26",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://interfax.com/newsroom/top-stories/113389/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "luna-28",
+      "title": "Luna 28 sample return",
+      "agency_or_company": "Roscosmos / IKI",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2036",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2036-01-01",
+      "target_date_latest": "2036-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+      "date_history": [
+        {
+          "target_date": "2030",
+          "qualifier": "by",
+          "source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "said_on": "2023-12"
+        },
+        {
+          "target_date": "2034",
+          "qualifier": null,
+          "source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "said_on": "2025-10"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [
+        "luna-27a"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Polar sample return. TENTATIVE.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://english.elpais.com/science-tech/2026-04-09/russia-drops-out-of-the-race-to-the-moon-and-postpones-the-launch-of-its-next-spacecraft-to-2028.html",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "luna-29",
+      "title": "Luna 29",
+      "agency_or_company": "Roscosmos / IKI",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2032",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2032-01-01",
+      "target_date_latest": "2032-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "luna-27b"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Second-phase mission (orbiter per Interfax). TENTATIVE.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://interfax.com/newsroom/top-stories/113389/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "luna-30",
+      "title": "Luna 30 heavy rover",
+      "agency_or_company": "Roscosmos / IKI",
+      "country": "RU",
+      "programme": "Russian lunar programme",
+      "actor": "russia",
+      "track": "russia",
+      "display_track": "lane",
+      "lane_group": "russia",
+      "type": "mission",
+      "target_date": "2034",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2034-01-01",
+      "target_date_latest": "2034-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+      "date_history": [
+        {
+          "target_date": "2036",
+          "qualifier": null,
+          "source": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "said_on": "2025-10"
+        }
+      ],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [
+        "luna-29"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "Heavy lunar rover. TENTATIVE.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://interfax.com/newsroom/top-stories/113389/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "chandrayaan-4",
+      "title": "Chandrayaan-4 lunar sample return",
+      "agency_or_company": "ISRO",
+      "country": "IN",
+      "programme": "Chandrayaan",
+      "actor": "india",
+      "track": "india",
+      "display_track": "lane",
+      "lane_group": "india",
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SECONDARY",
+      "date_source": "https://www.dtnext.in/news/tamilnadu/kulasekarapattinam-to-launch-1st-rocket-in-march-april-2027-isro-chairman",
+      "date_history": [
+        {
+          "target_date": "2027",
+          "qualifier": null,
+          "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202454&lang=1&reg=3",
+          "said_on": "2025-12-11"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "southern polar region, ~84-86 deg S",
+      "summary": "Polar sample return; slipped from 2027 to 2028 (ISRO chairman, 1 Nov 2026).",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.dtnext.in/news/tamilnadu/kulasekarapattinam-to-launch-1st-rocket-in-march-april-2027-isro-chairman",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202454&lang=1&reg=3",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.news9live.com/science/isro-provides-updates-on-planned-planetary-exploration-missions-2966541",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.news9live.com/science/target-dates-for-isro-missions-revealed-in-new-report-2949240",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "chandrayaan-5-lupex",
+      "title": "Chandrayaan-5 / LUPEX (ISRO lander, JAXA rover)",
+      "agency_or_company": "ISRO / JAXA",
+      "country": "IN/JP",
+      "programme": "Chandrayaan",
+      "actor": "india",
+      "track": "india",
+      "display_track": "lane",
+      "lane_group": "india",
+      "type": "mission",
+      "target_date": "2028-09",
+      "target_date_qualifier": null,
+      "target_date_precision": "month",
+      "target_date_earliest": "2028-09-01",
+      "target_date_latest": "2028-09-30",
+      "date_label": "SECONDARY",
+      "date_source": "https://www.news9live.com/science/isro-to-launch-chandrayaan-5-lupex-in-september-2028-2949220",
+      "date_history": [
+        {
+          "target_date": "2029",
+          "qualifier": "by",
+          "source": "https://www.news9live.com/science/isro-to-launch-chandrayaan-5-lupex-in-september-2028-2949220",
+          "said_on": "earlier"
+        }
+      ],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": "south polar highlands",
+      "summary": "Water-ice prospecting near the south pole; launch on JAXA H3-24L.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202454&lang=1&reg=3",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.news9live.com/science/isro-to-launch-chandrayaan-5-lupex-in-september-2028-2949220",
+          "label": "SECONDARY"
+        },
+        {
+          "url": "https://www.news9live.com/science/target-dates-for-isro-missions-revealed-in-new-report-2949240",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "india-crewed-landing",
+      "title": "India first crewed lunar landing",
+      "agency_or_company": "ISRO",
+      "country": "IN",
+      "programme": "Indian human spaceflight",
+      "actor": "india",
+      "track": "india",
+      "display_track": "lane",
+      "lane_group": "india",
+      "type": "mission",
+      "target_date": "2040",
+      "target_date_qualifier": "by",
+      "target_date_precision": "year",
+      "target_date_earliest": "2026-11-11",
+      "target_date_latest": "2040-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198265&lang=1&reg=3",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "speculative",
+      "depends_on": [
+        "chandrayaan-4",
+        "chandrayaan-5-lupex"
+      ],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "\"1 st crewed lunar mission is tentatively planned by 2040\" (Space Vision 2047).",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198265&lang=1&reg=3",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.thehindu.com/sci-tech/science/isro-chairman-unveils-plans-for-indias-space-station-by-2035-moon-landing-by-2040/article69835045.ece",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-11-11"
+    },
+    {
+      "id": "ispace-mission-3",
+      "title": "ispace Mission 3 (ULTRA lander)",
+      "agency_or_company": "ispace",
+      "country": "JP",
+      "programme": "ispace commercial",
+      "actor": "ispace",
+      "track": "ispace",
+      "display_track": "lane",
+      "lane_group": "ispace",
+      "type": "mission",
+      "target_date": "2028",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2028-01-01",
+      "target_date_latest": "2028-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.ispace-inc.com/2026/11/13/ispace-completes-preliminary-design-review-pdrfor-the-mission-3-ultra-lander/",
+      "date_history": [],
+      "status": "upcoming",
+      "outcome": null,
+      "confidence": "confirmed",
+      "depends_on": [],
+      "converges_with": [],
+      "landing_site": null,
+      "summary": "First flight of the ULTRA commercial lander, developed with a METI SBIR Phase 3 subsidy.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.ispace-inc.com/2026/11/13/ispace-completes-preliminary-design-review-pdrfor-the-mission-3-ultra-lander/",
+          "label": "SOURCED"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "lunar-reactor-1",
+      "title": "Lunar Reactor-1 (LR-1): NASA fission surface power plant for the Moon Base",
+      "agency_or_company": "NASA / DOE",
+      "country": "US",
+      "programme": "Moon Base / Fission Surface Power",
+      "actor": "nasa",
+      "track": "nasa",
+      "display_track": "nasa",
+      "lane_group": null,
+      "type": "mission",
+      "target_date": "2030",
+      "target_date_qualifier": null,
+      "target_date_precision": "year",
+      "target_date_earliest": "2030-01-01",
+      "target_date_latest": "2030-12-31",
+      "date_label": "SOURCED",
+      "date_source": "https://www.nasa.gov/lunar-surface-technology/",
+      "date_history": [
+        {
+          "target_date": "2029-Q4",
+          "qualifier": "by",
+          "source": "https://www.nasa.gov/centers-and-facilities/glenn/nasa-seeks-industry-feedback-on-fission-surface-power/",
+          "said_on": "2025-08-14"
+        }
+      ],
+      "status": "slipped",
+      "outcome": null,
+      "confidence": "planned",
+      "depends_on": [],
+      "converges_with": [
+        "moon-base-phase-2",
+        "moon-base-phase-3"
+      ],
+      "landing_site": "near the lunar South Pole",
+      "summary": "First US fission reactor on the Moon, built with DOE, to power the Moon Base through the lunar night near the South Pole. NASA plans to offer launch and landing through the HLS Program. NASA issued the final Request for Proposals on 23 Nov 2026 (proposals due 21 Dec 2026); no contract awarded yet.",
+      "art": null,
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/lunar-surface-technology/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/12/ensuring-american-space-superiority/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-department-of-energy-to-develop-lunar-surface-reactor-by-2030/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/space-nuclear/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/5-america-underway-in-space-on-nuclear-power.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/glenn/nasa-seeks-industry-feedback-on-fission-surface-power/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2025/08/nasa-fsp-directive-aug42.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/building-the-moon-base-1.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/reference/moonbase-about/",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/04/fiscal-year-2027-full-budget-request.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ignition.pdf",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/NASAAdmin/status/2108349204569473383",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://x.com/NASAAdmin/status/2108176143190831110",
+          "label": "SOURCED"
+        },
+        {
+          "url": "https://newspaceeconomy.ca/2026/09/01/what-does-nasas-sparc-lunar-reactor-procurement-reveal-about-lunar-reactor-1/",
+          "label": "SECONDARY"
+        }
+      ],
+      "last_checked": "2026-12-03"
+    }
+  ]
+}

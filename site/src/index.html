@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-build="lt1i">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07090d">
+<title>Moon Life Path</title>
+<meta name="description" content="Moon Life Path: every path to a Moon base, tracked.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307090d'/%3E%3Cpath d='M5 11 C14 11 20 15 25 18' stroke='%233B82F6' stroke-width='2.2' fill='none'/%3E%3Cpath d='M5 15 C14 15 20 17 25 18' stroke='%2310B981' stroke-width='2.2' fill='none'/%3E%3Cpath d='M5 19 C14 19 20 18.5 25 18' stroke='%23F59E0B' stroke-width='2.2' fill='none'/%3E%3Cpath d='M5 23 C14 23 20 20 25 18' stroke='%23EF4444' stroke-width='2.2' fill='none'/%3E%3Ccircle cx='25.5' cy='18' r='3' fill='%23F1EFE8'/%3E%3C/svg%3E">
+<style>/*@@CSS@@*/</style>
+</head>
+<body>
+<a class="sr" href="#/timeline">Skip to timeline</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="wm wm-sm" href="#/" aria-label="Moon Life Path home" data-wordmark></a>
+    <div class="countdown" id="countdown" hidden></div>
+    <nav aria-label="Pages" id="nav">
+      <a href="#/timeline" data-nav="timeline">Timeline</a>
+      <a href="#/map" data-nav="map">Map</a>
+      <a href="#/numbers" data-nav="numbers">Numbers</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="home" data-page="home" aria-label="Introduction" style="padding:0">
+  <!-- Swap point: landing (v5). NASA south pole render as the main background; four arcs and example base points drawn in code. Map v4 (LOLA site plan) is unchanged, further down the page. -->
+  <div class="stage-box" id="stage-box">
+    <div class="stage" id="hero-stage">
+      <img class="bg" src="img/hero-nasa-south-pole.jpg" srcset="img/hero-nasa-south-pole-960.jpg 960w, img/hero-nasa-south-pole.jpg 1920w" sizes="100vw" alt="NASA rendering of the lunar south pole, with a crescent Earth on the horizon." width="1920" height="1080" fetchpriority="high">
+      <svg class="arcs" id="hero-ov" viewBox="0 0 1920 1080" preserveAspectRatio="none" aria-hidden="true"></svg>
+    </div>
+    <div class="shade"></div>
+  </div>
+  <div class="wrap content">
+    <div class="intro">
+      <h1 class="wm wm-hero" data-wordmark aria-label="Moon Life Path"></h1>
+      <p class="tagline">Every path to a Moon base, tracked</p>
+      <p class="kicker">Example positions only · not an announced site</p>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <span class="credit" id="hero-credit">Background: NASA</span>
+    <div class="hero-key" aria-label="Key">
+      <b>Key</b>
+      <div class="hk-row">
+        <span><img src="icons/nasa-capsule.svg" alt="" width="16" height="16">NASA</span>
+        <span><img src="icons/hls-lander.svg" alt="" width="16" height="16">HLS</span>
+        <span><img src="icons/spacex-rocket.svg" alt="" width="16" height="16">SpaceX</span>
+        <span><img src="icons/blue-origin-rocket.svg" alt="" width="16" height="16">Blue Origin</span>
+        <span><img src="icons/china-module.svg" alt="" width="16" height="16">China</span>
+      </div>
+      <div class="hk-row">
+        <span class="muted">Arcs: NASA / HLS / SpaceX / Blue Origin / China</span>
+      </div>
+      <p>Illustrative layout only. Not a real or announced base.</p>
+      <ul class="hk-sites" id="hero-sites" aria-label="Areas in the picture"></ul>
+    </div>
+  </div>
+</section>
+<nav class="pager pager-home" data-page="home" aria-label="Explore">
+  <div class="wrap">
+    <a href="#/timeline"><b>Timeline</b><span>Five tracks to the lunar south pole</span><i aria-hidden="true">→</i></a>
+    <a href="#/map"><b>Map</b><span>The south pole, on NASA's LOLA relief</span><i aria-hidden="true">→</i></a>
+    <a href="#/numbers"><b>Numbers</b><span>Where things stand</span><i aria-hidden="true">→</i></a>
+  </div>
+</nav>
+
+<section id="timeline" data-page="timeline" aria-labelledby="tl-h" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 id="tl-h">Timeline</h2><p class="h-big">Five tracks to the lunar south pole</p></div>
+      <p class="muted small" id="tl-count" aria-live="polite"></p>
+    </div>
+    <div class="filters" role="group" aria-label="Filters">
+      <div class="chip-row" id="chips-tracks"><span class="lbl">Tracks</span></div>
+      <div class="chip-row" id="chips-lanes"><span class="lbl">Grey lanes</span></div>
+      <div class="chip-row" id="chips-more"><span class="lbl">Show</span></div>
+      <div class="chip-row"><span class="lbl">Quick</span>
+        <button class="quick" data-quick="main">Main five</button>
+        <button class="quick" data-quick="all">All</button>
+        <button class="quick" data-quick="clear">Clear</button>
+      </div>
+    </div>
+    <div class="tl-shell">
+      <div class="tl-scroll" id="tl-scroll">
+        <div class="tl-inner">
+          <div class="tl-labels" id="tl-labels"></div>
+          <svg id="tl-svg" role="list" aria-label="Missions and milestones by track"></svg>
+        </div>
+      </div>
+    </div>
+    <div class="tl-hint"><span>Scroll sideways for more years. Select a dot for details. 2022–2026 and 2033 onwards are compressed.</span><span id="tl-share"></span></div>
+
+    <div class="legend">
+      <div class="card">
+        <h3>Line style = how solid the date is</h3>
+        <div class="lg-item"><svg width="18" height="18"><circle cx="9" cy="9" r="6.5" fill="#cfd5de" stroke="#cfd5de" stroke-width="2"/></svg><span><b>Solid: confirmed.</b> Already flown, or under contract with the operator's own date from the last six months.</span></div>
+        <div class="lg-item"><svg width="18" height="18"><circle cx="9" cy="9" r="6.5" fill="none" stroke="#cfd5de" stroke-width="2"/></svg><span><b>Outline: planned.</b> An official date, but older than six months, without contract evidence, or only quoted by officials in the press.</span></div>
+        <div class="lg-item"><svg width="18" height="18"><circle cx="9" cy="9" r="6.5" fill="none" stroke="#cfd5de" stroke-width="2" stroke-dasharray="3 2.6"/></svg><span><b>Dashed: speculative.</b> No published date, hedged wording, or a press-only date that has slipped twice.</span></div>
+      </div>
+      <div class="card">
+        <h3>Shapes and bars</h3>
+        <div class="lg-item"><svg width="18" height="18"><circle cx="9" cy="9" r="6" fill="#cfd5de"/></svg><span><b>Circle:</b> mission</span></div>
+        <div class="lg-item"><svg width="18" height="18"><rect x="4" y="4" width="10" height="10" transform="rotate(45 9 9)" fill="#cfd5de"/></svg><span><b>Diamond:</b> milestone (shown on the row under its track)</span></div>
+        <div class="lg-item"><svg width="18" height="18"><rect x="1" y="7.5" width="16" height="3" rx="1.5" fill="#cfd5de" opacity=".35"/></svg><span><b>Faint bar:</b> the date window the source allows (a year, a half, a range)</span></div>
+        <div class="lg-item"><svg width="18" height="18"><circle cx="9" cy="9" r="8" fill="none" stroke="#F1EFE8" stroke-width="1.4"/><circle cx="9" cy="9" r="3" fill="#F1EFE8"/></svg><span><b>Ring:</b> a sourced convergence where tracks depend on each other</span></div>
+        <div class="lg-item"><svg width="18" height="18"><path d="M4 3 V15 M4 3 H9 M4 15 H9" stroke="#A78BFA" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/><circle cx="13" cy="15" r="3.5" fill="#A78BFA"/><circle cx="13" cy="3" r="3" fill="#cfd5de"/></svg><span><b>Dashed join (↔):</b> a linked copy of an entry from its home track, also drawn on a partner's track. Counted once.</span></div>
+      </div>
+      <div class="card">
+        <h3>Refuelling sits on HLS, for now</h3>
+        <p>Propellant transfer, the first tanker flight and the depot stay on the HLS track. Later, refuelling may become a <b>future shared stop</b> drawn on every track that uses it.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px" id="ring-section">
+      <div class="sec-head" style="margin-bottom:10px"><div><h2>Convergence rings</h2><p class="muted small" style="margin:0">Only real, sourced rings are shown.</p></div></div>
+      <div id="ring-cards"></div>
+    </div>
+  </div>
+</section>
+
+<section id="map" data-page="map" aria-labelledby="map-h" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 id="map-h">Map</h2><p class="h-big">The south pole, on NASA's LOLA relief</p></div>
+      <div class="tabs" role="tablist" aria-label="Map scale">
+        <button class="tab" role="tab" id="tab-site" aria-controls="map-site" aria-selected="true">Site plan</button>
+        <button class="tab" role="tab" id="tab-region" aria-controls="map-region" aria-selected="false">South pole region</button>
+      </div>
+    </div>
+    <div class="map-grid">
+      <div>
+        <!-- Swap point: site-plan view. Built in code from siteplan-v4.json on the real LOLA 5 m/px crop. -->
+        <figure class="map-fig wide" id="map-site" role="tabpanel" aria-labelledby="tab-site">
+          <img class="base" src="img/lola-site-plan-v4.jpg" alt="LOLA 5 metre relief of a 6 by 3.4 km area on the Shackleton crater rim and connecting ridge, near the south pole." width="1200" height="675" loading="lazy">
+          <svg class="ov" id="ov-site" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+          <div class="inset small"><img src="img/lola-shackleton-inset.jpg" alt="Locator: Shackleton crater" width="600" height="600" loading="lazy"><svg id="ov-site-inset" viewBox="0 0 600 600" aria-hidden="true"></svg><div class="cap">Locator</div></div>
+          <div class="pins" id="site-pins" role="group" aria-label="Entries on the site plan, one dot per list entry"></div>
+        </figure>
+        <div class="pin-card card" id="pin-card" hidden aria-live="polite"></div>
+        <div class="map-cap" id="site-cap"><b>South pole site plan</b><span id="site-note">Illustrative, not a real base or announced site. Positions are examples.</span><ol id="site-legend"></ol><span class="muted cr">Base: NASA/GSFC LOLA 5 m/px, Barker et al. 2021</span></div>
+        <!-- Swap point: region view. -->
+        <figure class="map-fig" id="map-region" role="tabpanel" aria-labelledby="tab-region" hidden>
+          <img class="base" src="img/lola-region.jpg" alt="LOLA relief map of the lunar south pole, about 340 km across, with the 85 degrees south circle." width="1400" height="1400" loading="lazy">
+          <svg class="ov" id="ov-region" viewBox="0 0 1400 1400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+          <div class="mtitle"><b>South pole region</b><span>About 340 km across, pole at centre.</span></div>
+          <div class="inset"><img src="img/lola-shackleton-inset.jpg" alt="Shackleton crater close-up" width="600" height="600" loading="lazy"><svg id="ov-region-inset" viewBox="0 0 600 600" aria-hidden="true"></svg><div class="cap">Shackleton crater (inset)</div></div>
+          <span class="mcredit">Base: NASA/GSFC LOLA 80 m/px, Barker et al. 2021</span>
+        </figure>
+      </div>
+      <aside class="card" aria-labelledby="sites-h">
+        <h3 id="sites-h">Headed for the south polar region</h3>
+        <p class="small muted" style="margin-bottom:10px">Entries whose landing site is the south pole region. Each has a numbered dot on the site plan. Exact sites are mostly unpublished, so dot positions are illustrative, grouped by what the entry does.</p>
+        <ul class="site-list" id="site-list"></ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="numbers" data-page="numbers" aria-labelledby="num-h" hidden>
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="num-h">Numbers</h2><p class="h-big">Where things stand</p></div><p class="muted small">Select a number to see every item behind it.</p></div>
+    <div class="stats" id="stats"></div>
+    <div class="card slips"><h3>Dates that have slipped</h3><ul id="slips"></ul></div>
+  </div>
+</section>
+
+<section id="numbers-list" data-page="numbers-list" aria-labelledby="nl-h" hidden>
+  <div class="wrap">
+    <a class="back" href="#/numbers"><span aria-hidden="true">←</span> All numbers</a>
+    <div class="sec-head"><div><h2>Numbers</h2><p class="h-big" id="nl-h"></p></div><p class="muted small" id="nl-count"></p></div>
+    <div class="nl-table" id="nl-list" role="list"></div>
+  </div>
+</section>
+
+<nav class="pager" id="pager" aria-label="Next page" hidden><div class="wrap" id="pager-in"></div></nav>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span id="foot-data">Data from KiwiThinker’s research wiki.</span>
+    <span>A <a href="https://x.com/KiwiThinker" target="_blank" rel="noopener">KiwiThinker</a> project. Landing image: NASA. Relief maps: NASA/GSFC LOLA, Barker et al. 2021. Track icons are custom, with no agency logos.</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="p-title" aria-hidden="true">
+  <div class="bar" id="p-bar"></div>
+  <div class="ph"><div><div class="kicker" id="p-kicker"></div><h3 id="p-title"></h3></div><button class="x" id="p-close" aria-label="Close details">×</button></div>
+  <div class="pb" id="p-body"></div>
+</aside>
+
+<script type="application/json" id="mlp-data">/*@@DATA@@*/</script>
+<script type="application/json" id="mlp-siteplan">/*@@SITEPLAN@@*/</script>
+<script>/*@@JS@@*/</script>
+</body>
+</html>
