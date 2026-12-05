@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"
+     width="256" height="256" fill="none">
+  <polygon fill="#F59E0B" points="128.00,12.00 158.00,78.00 98.00,78.00"/>
+  <polygon fill="#F59E0B" points="98.00,74.00 158.00,74.00 158.00,206.00 98.00,206.00"/>
+  <polygon fill="#F59E0B" points="98.00,168.00 98.00,214.00 52.00,222.00 52.00,198.00"/>
+  <polygon fill="#F59E0B" points="158.00,168.00 158.00,214.00 204.00,222.00 204.00,198.00"/>
+  <polygon fill="#F59E0B" points="108.00,200.00 148.00,200.00 160.00,244.00 96.00,244.00"/>
+</svg>
