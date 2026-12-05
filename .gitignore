@@ -1,0 +1,17 @@
+# Build and test output
+dist/
+screenshots/
+/tmp-mlp-serve/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Local env and secrets
+.env
+.env.*
+*.pem
+*.key
